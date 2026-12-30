@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://chemobook.github.io/sitemap.xml
 Sitemap: https://chemobook.github.io/tablo/sitemap.xml
+Sitemap: https://chemobook.github.io/NXCockpit/sitemap.xml
